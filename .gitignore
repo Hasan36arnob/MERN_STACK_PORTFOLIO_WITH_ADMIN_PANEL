@@ -1,0 +1,6 @@
+backend/node_modules
+portfolio/node_modules
+dashboard/node_modules
+backend/config
+config.bat
+node_modules
